@@ -40,3 +40,72 @@
       "calt" 1;
   }
 }
+
+/* Scroll-reveal: paired with <Reveal /> (adds .is-visible on intersect) */
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.8s cubic-bezier(0.2, 0.8, 0.25, 1),
+      transform 0.8s cubic-bezier(0.2, 0.8, 0.25, 1);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-stagger > * {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.7s cubic-bezier(0.2, 0.8, 0.25, 1),
+      transform 0.7s cubic-bezier(0.2, 0.8, 0.25, 1);
+  }
+  .reveal-stagger.is-visible > * {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-stagger.is-visible > *:nth-child(2) {
+    transition-delay: 0.09s;
+  }
+  .reveal-stagger.is-visible > *:nth-child(3) {
+    transition-delay: 0.18s;
+  }
+  .reveal-stagger.is-visible > *:nth-child(4) {
+    transition-delay: 0.27s;
+  }
+  .reveal-stagger.is-visible > *:nth-child(5) {
+    transition-delay: 0.36s;
+  }
+  .reveal-stagger.is-visible > *:nth-child(6) {
+    transition-delay: 0.45s;
+  }
+  .reveal-stagger.is-visible > *:nth-child(7) {
+    transition-delay: 0.54s;
+  }
+  .animate-float {
+    animation: floaty 5s ease-in-out infinite;
+  }
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .animate-float {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,33 @@
+.
+├── README.md
+├── biome.json
+├── next.config.ts
+├── package.json
+├── pnpm-lock.yaml
+├── pnpm-workspace.yaml
+├── postcss.config.js
+├── public
+│   ├── favicon.png
+│   ├── file.svg
+│   ├── globe.svg
+│   ├── next.svg
+│   └── window.svg
+├── src
+│   └── app
+│       ├── globals.css
+│       ├── layout.tsx
+│       └── page.tsx
+├── tailwind.config.ts
+├── tree.sh
+├── tree.txt
+└── tsconfig.json
+
+4 directories, 19 files
+
+src/*.ts, *.tsx の統計:
+合計行数: 61
+合計文字数: 1615
+合計ファイルサイズ(bytes): 1615
+
+開発環境の容量:
+1.5M	.
